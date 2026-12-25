@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 10:10",
+ "updated": "2026-12-25 19:18",
  "adjacent": 2,
  "duration": 120,
  "target": "2027-01-01",
@@ -1829,10 +1829,10 @@
    ]
   }
  ],
- "changes_since": "2026-12-24 19:32",
+ "changes_since": "2026-12-25 10:10",
  "weeks": [
   {
-   "updated": "2026-12-25 10:10",
+   "updated": "2026-12-25 19:18",
    "adjacent": 2,
    "duration": 120,
    "target": "2027-01-01",
@@ -3662,10 +3662,10 @@
      ]
     }
    ],
-   "changes_since": "2026-12-24 19:32"
+   "changes_since": "2026-12-25 10:10"
   },
   {
-   "updated": "2026-12-25 10:10",
+   "updated": "2026-12-25 19:18",
    "adjacent": 2,
    "duration": 120,
    "target": "2027-01-08",
@@ -4374,10 +4374,10 @@
      ]
     }
    ],
-   "changes_since": "2026-12-24 19:33"
+   "changes_since": "2026-12-25 10:10"
   },
   {
-   "updated": "2026-12-25 10:11",
+   "updated": "2026-12-25 19:18",
    "adjacent": 2,
    "duration": 120,
    "target": "2027-01-15",
@@ -5447,7 +5447,10 @@
      "close": "23:00"
     }
    ],
-   "changes": null,
+   "changes": {
+    "gone": [],
+    "added": []
+   },
    "poll": [
     {
      "date": "2027-01-15",
@@ -5509,7 +5512,7 @@
      ]
     }
    ],
-   "changes_since": null
+   "changes_since": "2026-12-25 10:11"
   }
  ]
 }
