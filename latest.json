@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 10:33",
+ "updated": "2026-12-30 19:54",
  "adjacent": 2,
  "duration": 120,
  "target": "2027-01-01",
@@ -40,10 +40,10 @@
   "added": []
  },
  "poll": [],
- "changes_since": "2026-12-29 20:36",
+ "changes_since": "2026-12-30 10:33",
  "weeks": [
   {
-   "updated": "2026-12-30 10:33",
+   "updated": "2026-12-30 19:54",
    "adjacent": 2,
    "duration": 120,
    "target": "2027-01-01",
@@ -84,10 +84,10 @@
     "added": []
    },
    "poll": [],
-   "changes_since": "2026-12-29 20:36"
+   "changes_since": "2026-12-30 10:33"
   },
   {
-   "updated": "2026-12-30 10:33",
+   "updated": "2026-12-30 19:54",
    "adjacent": 2,
    "duration": 120,
    "target": "2027-01-08",
@@ -796,10 +796,10 @@
      ]
     }
    ],
-   "changes_since": "2026-12-29 20:36"
+   "changes_since": "2026-12-30 10:33"
   },
   {
-   "updated": "2026-12-30 10:33",
+   "updated": "2026-12-30 19:54",
    "adjacent": 2,
    "duration": 120,
    "target": "2027-01-15",
@@ -1934,7 +1934,7 @@
      ]
     }
    ],
-   "changes_since": "2026-12-29 20:37"
+   "changes_since": "2026-12-30 10:33"
   }
  ]
 }
